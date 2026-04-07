@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+psycopg2-binary
+SQLAlchemy
+praw
+transformers
+torch
+PyYAML
+confluent-kafka
+redis

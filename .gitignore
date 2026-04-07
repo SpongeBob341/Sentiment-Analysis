@@ -1,0 +1,11 @@
+# Secrets — never commit
+.env
+
+# Python
+/backend/venv/
+/backend/__pycache__/
+*.pyc
+
+# Node
+/frontend/node_modules/
+/frontend/package-lock.json

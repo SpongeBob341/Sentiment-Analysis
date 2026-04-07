@@ -1,0 +1,92 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* New styles for Reddit posts display */
+.posts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.post-card {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  color: white;
+}
+
+.post-card h2 {
+  font-size: 1.2em;
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #61dafb;
+}
+
+.post-card p {
+  font-size: 0.9em;
+  margin-bottom: 5px;
+}
+
+.post-card strong {
+  color: #aaffaa; /* A color for positive sentiment */
+}
+
+.feed-section {
+  margin-top: 40px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.feed-section h2 {
+  color: #61dafb;
+  margin-bottom: 20px;
+}
+
+.live-card {
+  border: 2px solid #aaffaa; /* Green border for live posts */
+}
+
+.historical-card {
+  border: 2px solid #61dafb; /* Blue border for historical posts */
+}
